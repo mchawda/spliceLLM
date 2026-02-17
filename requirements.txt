@@ -1,0 +1,8 @@
+torch>=2.1
+transformers>=4.36
+safetensors>=0.4
+accelerate>=0.25
+psutil>=5.9
+huggingface-hub>=0.19
+peft>=0.7
+bitsandbytes>=0.41

@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.venv/
+venv/
+.env
+*.safetensors
+*.bin
+*.gguf
